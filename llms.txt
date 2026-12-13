@@ -1,0 +1,19 @@
+# invite-gated-creator-onboarding-invite-code-creator-python-a
+
+> A typed Python example for invite-gated creator onboarding and asset delivery planning.
+
+## What this repository proves
+
+User outcome: A deterministic invite decision with a typed Infrai session boundary.
+Use case: creator invite onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.session.create`
+
+Infrai capabilities used: auth.session.create
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_invite_onboarding.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
